@@ -78,7 +78,7 @@ h1,h2,h3,h4,p{margin:0}
 .menu>a:not(.btn) small{font:400 22px/1 var(--en)}
 .menu .btn{margin-top:22px}
 .menu .soc{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:28px}
-.menu .soc a{display:grid;place-items:center;width:46px;height:46px;border:2px solid var(--ink);color:var(--ink)}
+.menu .soc a{display:grid;place-items:center;width:46px;height:46px;border:1.5px solid var(--ink);border-radius:50%;color:var(--ink)}
 .menu .soc svg{width:22px;height:22px}
 
 .hero{position:relative;z-index:2;padding:calc(var(--bar) + clamp(10px,2vw,28px)) var(--gut) 0}
@@ -163,12 +163,11 @@ h1,h2,h3,h4,p{margin:0}
 .outline{color:transparent;-webkit-text-stroke:1.5px var(--cream)}
 .dh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end;margin-top:clamp(24px,3vw,40px)}
 .dh .lead{margin-top:10px;color:var(--mute)}
-.plat{display:grid;grid-template-columns:repeat(4,auto);gap:10px}
-.plat a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 18px;border:1px solid rgba(239,230,204,.32);color:var(--cream);text-decoration:none;font-weight:700;font-size:15px;line-height:1;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
-.plat svg{width:20px;height:20px;flex:none}
+.plat{display:flex;gap:10px}
+.plat a{display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(239,230,204,.3);border-radius:50%;color:var(--cream);transition:background .2s,color .2s,border-color .2s}
+.plat svg{width:19px;height:19px}
 @media(hover:hover){.plat a:hover{background:var(--cream);border-color:var(--cream);color:var(--ink)}}
-@media(max-width:900px){.dh{grid-template-columns:minmax(0,1fr)}.plat{justify-content:start}}
-@media(max-width:600px){.plat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.dh{grid-template-columns:minmax(0,1fr)}}
 .crate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 18px;margin-top:clamp(28px,4vw,52px)}
 .rel{display:block;text-decoration:none;color:var(--cream)}
 .rel .slv{position:relative;margin-top:14%}
@@ -210,9 +209,11 @@ details[open] .pm::after{transform:rotate(0)}
 .fcols h3{margin-bottom:8px;font-weight:900;font-size:15px}
 .fcols a{display:flex;align-items:center;gap:10px;width:fit-content;padding:7px 0;text-decoration:none;font-weight:700;font-size:16px;line-height:1.5}
 .fcols a:hover{text-decoration:underline;text-underline-offset:4px}
-.fcols a svg{width:18px;height:18px;flex:none}
-.fcols a i{font-style:normal;font-weight:500}
-@media(max-width:600px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}.fcols>div:last-child{grid-column:1/-1}}
+.ics{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.fcols .ics a{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1.5px solid var(--ink);border-radius:50%;color:var(--ink);transition:background .2s,color .2s}
+.ics svg{width:19px;height:19px}
+@media(hover:hover){.fcols .ics a:hover{background:var(--ink);color:var(--coral)}}
+@media(max-width:600px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}.fcols>div:first-child{grid-column:1/-1}}
 .fbot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;padding-top:16px;border-top:2px solid var(--ink);font-weight:700;font-size:14px}
 .fbot a{text-decoration:none}
 .fname{margin-top:28px;transform:translateY(14%)}
@@ -448,10 +449,10 @@ details[open] .pm::after{transform:rotate(0)}
 <p class="lead">از آلبوم Khalafe Shar'E تا تازه‌ترین تک‌آهنگ‌ها. روی هر کاور بزن و گوش بده.</p>
 </div>
 <div class="plat">
-<a href="https://open.spotify.com/artist/6RI9dCO9scZq1ZaEsNj0FK" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-spotify"/></svg><span>Spotify</span></a>
-<a href="https://music.apple.com/us/artist/ahood/1551558067" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-apple"/></svg><span>Apple Music</span></a>
-<a href="https://www.youtube.com/@ahoodism" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-youtube"/></svg><span>YouTube</span></a>
-<a href="https://soundcloud.com/ahoodism" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-soundcloud"/></svg><span>SoundCloud</span></a>
+<a href="https://open.spotify.com/artist/6RI9dCO9scZq1ZaEsNj0FK" target="_blank" rel="noopener" title="Spotify" aria-label="Spotify"><svg aria-hidden="true"><use href="#l-spotify"/></svg></a>
+<a href="https://music.apple.com/us/artist/ahood/1551558067" target="_blank" rel="noopener" title="Apple Music" aria-label="Apple Music"><svg aria-hidden="true"><use href="#l-apple"/></svg></a>
+<a href="https://www.youtube.com/@ahoodism" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg aria-hidden="true"><use href="#l-youtube"/></svg></a>
+<a href="https://soundcloud.com/ahoodism" target="_blank" rel="noopener" title="SoundCloud" aria-label="SoundCloud"><svg aria-hidden="true"><use href="#l-soundcloud"/></svg></a>
 </div>
 </div>
 <div class="crate" id="crate"></div>
@@ -480,8 +481,8 @@ details[open] .pm::after{transform:rotate(0)}
 <footer class="foot">
 <div class="wrap">
 <div class="fcols">
-<div><h3>گوش بده</h3><a href="https://open.spotify.com/artist/6RI9dCO9scZq1ZaEsNj0FK" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-spotify"/></svg>Spotify</a><a href="https://music.apple.com/us/artist/ahood/1551558067" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-apple"/></svg>Apple Music</a><a href="https://www.youtube.com/@ahoodism" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-youtube"/></svg>YouTube</a><a href="https://soundcloud.com/ahoodism" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-soundcloud"/></svg>SoundCloud</a></div>
-<div><h3>دنبال کن</h3><a href="https://www.instagram.com/ahoodisme" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-instagram"/></svg><span dir="ltr">Instagram <i>@ahoodisme</i></span></a><a href="https://x.com/ahoodism" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-x"/></svg><span dir="ltr">X <i>@ahoodism</i></span></a></div>
+<div><h3>گوش بده</h3><div class="ics"><a href="https://open.spotify.com/artist/6RI9dCO9scZq1ZaEsNj0FK" target="_blank" rel="noopener" title="Spotify" aria-label="Spotify"><svg aria-hidden="true"><use href="#l-spotify"/></svg></a><a href="https://music.apple.com/us/artist/ahood/1551558067" target="_blank" rel="noopener" title="Apple Music" aria-label="Apple Music"><svg aria-hidden="true"><use href="#l-apple"/></svg></a><a href="https://www.youtube.com/@ahoodism" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg aria-hidden="true"><use href="#l-youtube"/></svg></a><a href="https://soundcloud.com/ahoodism" target="_blank" rel="noopener" title="SoundCloud" aria-label="SoundCloud"><svg aria-hidden="true"><use href="#l-soundcloud"/></svg></a></div></div>
+<div><h3>دنبال کن</h3><div class="ics"><a href="https://www.instagram.com/ahoodisme" target="_blank" rel="noopener" title="Instagram @ahoodisme" aria-label="Instagram @ahoodisme"><svg aria-hidden="true"><use href="#l-instagram"/></svg></a><a href="https://x.com/ahoodism" target="_blank" rel="noopener" title="X @ahoodism" aria-label="X @ahoodism"><svg aria-hidden="true"><use href="#l-x"/></svg></a></div></div>
 <div><h3>همین صفحه</h3><a href="#preorder">پیش‌خرید</a><a href="#album">آلبوم جدید</a><a href="#music">آهنگ‌ها</a><a href="#faq">پرسش‌ها</a></div>
 </div>
 <div class="fbot"><span dir="ltr">© 2026 AHOOD</span><a href="#top">بالای صفحه ↑</a></div>
