@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AHOOD Site Preview</title>
+<meta name="claude:search" content="Design preview of a one-page album pre-order website for the rapper Ahood (عیهود). A giant condensed AHOOD title sits over a line-art vinyl record sinking into a coral field, followed by pre-order cards for digital, CD, VIP box and T-shirt, a paper poster section with a redacted tracklist, a crate of record sleeves for the discography, FAQ and a checkout sheet. Record-store and gig-poster look in charcoal, coral and paper, Persian right-to-left with English display type.">
+<meta name="description" content="پیش‌نمایش سایت پیش‌خرید آلبوم جدید عیهود: نسخه‌ی دیجیتال، CD، پک VIP و تیشرت.">
+<meta name="theme-color" content="#1a1917">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AHOOD — آلبوم جدید عیهود">
+<meta property="og:description" content="پیش‌نمایش سایت پیش‌خرید آلبوم جدید عیهود">
+<meta property="og:url" content="https://ardasharafi.github.io/ahood/">
+<meta property="og:image" content="https://ardasharafi.github.io/ahood/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/IRANSansX-Black.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* VOICE occasion: an artist's record-shop poster, loud and analog
+   IDEA a vinyl record, its sleeve and the gig poster that sells it
+   PICTURE line-art record spinning, half sunk into a coral field, lines inverting across the edge; label printed AHOOD / عیهود
+   COLOUR charcoal #1a1917 ground, coral #ff5f2e fields, paper #ebe6dc poster, cream #efe6cc ink
+   TYPE Anton for English poster words, IRANSansX for Persian, Space Mono for sleeve small print
+   LAYOUT laptop: name across the top, copy right, record bottom-left on the coral edge; phone: name, copy, record, coral */
+@font-face{font-family:"IRANSansX";src:url("fonts/IRANSansX-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IRANSansX";src:url("fonts/IRANSansX-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"IRANSansX";src:url("fonts/IRANSansX-DemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"IRANSansX";src:url("fonts/IRANSansX-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"IRANSansX";src:url("fonts/IRANSansX-Black.woff2") format("woff2");font-weight:800 900;font-display:swap}
+@font-face{font-family:"Anton";src:url("fonts/Anton-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Space Mono";src:url("fonts/SpaceMono-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Space Mono";src:url("fonts/SpaceMono-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--coal:#1a1917;--coal2:#221f1c;--coal3:#2d2a26;--coral:#ff5f2e;--coral2:#d9461a;--paper:#ebe6dc;--cream:#efe6cc;--mute:#bdb39b;--line:rgba(239,230,204,.16);--ink:#1a1917;--fa:"IRANSansX",Tahoma,"Segoe UI",sans-serif;--en:"Anton",Impact,"Arial Narrow",sans-serif;--mono:"Space Mono",ui-monospace,Menlo,Consolas,monospace;--gut:max(5vw,16px);--rec:clamp(268px,44vw,600px);--bar:64px}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--coal);scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 8px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--coal);color:var(--cream);font:400 16px/1.8 var(--fa);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3,h4,p{margin:0}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.en{font-family:var(--en);font-weight:400;text-transform:uppercase;letter-spacing:.005em}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding:clamp(56px,8vw,112px) var(--gut)}
+.fitbox{line-height:.84}
+.fit{display:block;width:max-content;white-space:nowrap;line-height:.84;font-size:clamp(56px,16vw,240px)}
+.h2{font-weight:900;font-size:clamp(28px,3.4vw,44px);line-height:1.3;text-wrap:balance}
+.lead{font-size:17px;max-width:36em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:2px solid currentColor;background:none;text-decoration:none;font-weight:800;font-size:16px;line-height:1.2;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.fill{background:var(--coral);border-color:var(--coral);color:var(--ink)}
+.btn.line{color:var(--cream)}
+.btn.ink{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.btn.sm{min-height:44px;padding:0 16px;font-size:15px}
+@media(hover:hover){.btn.fill:hover{background:var(--cream);border-color:var(--cream)}.btn.line:hover{background:var(--cream);border-color:var(--cream);color:var(--ink)}.btn.ink:hover{background:var(--coral);color:var(--ink)}}
+
+.bar{position:fixed;inset:0 0 auto;z-index:40;height:var(--bar);display:flex;align-items:center;gap:24px;padding-inline:var(--gut);border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+.bar.solid{background:rgba(26,25,23,.92);border-color:var(--line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.logo b{font:400 30px/1 var(--en);color:var(--coral)}
+.logo span{font-weight:800;font-size:15px;color:var(--mute)}
+.nav{display:flex;gap:clamp(16px,2.4vw,32px);margin-inline-start:auto}
+.nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--mute);padding:10px 0}
+.nav a:hover{color:var(--cream)}
+.burger{display:none;place-items:center;width:44px;height:44px;border:2px solid var(--cream);background:none}
+.burger i{display:block;width:18px;height:2px;background:var(--cream);box-shadow:0 6px 0 var(--cream),0 -6px 0 var(--cream)}
+@media(max-width:860px){.nav{display:none}.bar .cta{margin-inline-start:auto}.burger{display:grid}}
+
+.menu{position:fixed;inset:0;z-index:50;display:none;flex-direction:column;gap:4px;padding:calc(var(--bar) + 16px) var(--gut) 28px;background:var(--coral);color:var(--ink);overflow:auto}
+.menu.open{display:flex}
+.menu .x{position:absolute;top:10px;left:var(--gut);width:44px;height:44px;border:2px solid var(--ink);background:none;font-size:28px;line-height:1;color:var(--ink)}
+.menu>a:not(.btn){display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;border-bottom:2px solid var(--ink);text-decoration:none;font-weight:900;font-size:32px;line-height:1.3}
+.menu>a:not(.btn) small{font:400 22px/1 var(--en)}
+.menu .btn{margin-top:22px}
+.menu .soc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:auto;padding-top:28px;font-weight:700}
+.menu .soc a{text-decoration:none;padding:8px 0}
+
+.hero{position:relative;z-index:2;padding:calc(var(--bar) + clamp(10px,2vw,28px)) var(--gut) 0}
+.hero h1{color:var(--coral)}
+.hero-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;min-height:calc(var(--rec) / 2 + 48px);padding:clamp(18px,3vw,40px) 0 48px}
+.copy .h2{margin-bottom:14px}
+.copy .lead{margin-bottom:26px;color:var(--mute)}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.note{margin-top:18px;font-size:13px;color:var(--mute)}
+.rec{position:absolute;z-index:3;width:var(--rec);height:var(--rec);left:calc(var(--gut) - var(--rec) * .06);bottom:calc(var(--rec) / -2);pointer-events:none}
+.spin{transform-origin:300px 300px;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:760px){.hero-row{grid-template-columns:minmax(0,1fr);min-height:0;padding-bottom:calc(var(--rec) / 2 + 28px)}.rec{left:50%;margin-left:calc(var(--rec) / -2)}}
+
+.po{position:relative;z-index:1;background:var(--coral);color:var(--ink)}
+.po-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;min-height:calc(var(--rec) / 2 - 40px);margin-bottom:clamp(28px,4vw,48px)}
+.po-head .h2{margin-top:18px}
+.po-head p{margin-top:10px;font-weight:600;font-size:17px}
+@media(max-width:760px){.po.band{padding-top:calc(var(--rec) / 2 + 32px)}.po-head{grid-template-columns:minmax(0,1fr);min-height:0}}
+.eds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:1100px){.eds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.eds{grid-template-columns:minmax(0,1fr)}}
+.ed{position:relative;display:flex;flex-direction:column;background:var(--coal);color:var(--cream)}
+.ed .pic{position:relative;aspect-ratio:4/3;display:grid;place-items:center;background:var(--coal2);border-bottom:1px solid var(--line)}
+.ed .pic svg{width:82%;height:82%}
+.ed .tag{position:absolute;top:14px;right:14px;padding:8px 12px;background:var(--ink);color:var(--cream);font-weight:900;font-size:14px;line-height:1;transform:rotate(-5deg)}
+.ed .body{display:flex;flex-direction:column;gap:8px;flex:1;padding:20px 20px 22px}
+.ed .k{font:400 22px/1 var(--en);color:var(--coral);letter-spacing:.02em;text-align:right}
+.ed h3{font-size:24px;font-weight:900;line-height:1.35}
+.ed p{font-size:15px;line-height:1.75;color:var(--mute)}
+.sizes{display:flex;gap:6px;margin-top:2px;direction:ltr;justify-content:flex-end}
+.sizes span{padding:8px 10px;border:1px solid var(--line);font:700 13px/1 var(--mono)}
+.ed .row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px dashed var(--line)}
+.price{white-space:nowrap;font-weight:900;font-size:20px;line-height:1.2}
+.price small{margin-inline-start:4px;font-size:13px;font-weight:600;color:var(--mute)}
+.ed.vip{background:var(--cream);color:var(--ink)}
+.ed.vip .pic{background:#e2d8bd;border-color:rgba(26,25,23,.18)}
+.ed.vip p,.ed.vip .price small{color:#4f4a40}
+.ed.vip .k{color:var(--coral2)}
+.ed.vip .sizes span{border-color:rgba(26,25,23,.3)}
+.ed.vip .row{border-color:rgba(26,25,23,.35)}
+.trust{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 28px;margin:32px 0 0;padding:18px 0 0;border-top:2px solid var(--ink)}
+.trust b{display:block;font-weight:900;font-size:16px}
+.trust span{font-size:14px;font-weight:500}
+@media(max-width:700px){.trust{grid-template-columns:minmax(0,1fr)}}
+
+.strip{overflow:hidden;background:var(--coal);direction:ltr;border-bottom:1px solid var(--line)}
+.track{display:flex;align-items:center;gap:30px;width:max-content;padding:18px 0;animation:mq 46s linear infinite}
+.track span{white-space:nowrap;font:400 clamp(26px,3.2vw,44px)/1.1 var(--en);color:var(--cream)}
+.track span[dir=rtl]{font:900 clamp(22px,2.8vw,36px)/1.3 var(--fa)}
+.track svg{width:24px;height:24px;flex:none;color:var(--coral)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.album{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .09 0 0 0 0 .08 0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");color:var(--ink)}
+.al-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(36px,6vw,96px);align-items:center}
+.star{width:44px;height:44px;color:var(--coral2);margin-bottom:14px}
+.al-word{color:var(--coral2)}
+.album .h2{margin-top:20px}
+.album .lead{margin-top:12px;color:#5a544b}
+.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin-top:28px}
+.side h3{padding-bottom:10px;border-bottom:2px solid var(--ink);font:700 13px/1 var(--mono);letter-spacing:.06em;direction:ltr;text-align:right}
+.side ol{list-style:none;margin:0;padding:0}
+.side li{display:flex;align-items:center;gap:14px;height:44px;border-bottom:1px solid rgba(26,25,23,.22)}
+.side li b{width:24px;flex:none;font:700 13px/1 var(--mono)}
+.side li i{display:block;height:12px;background:var(--ink)}
+.tl-cap{margin-top:14px;font-size:14px;color:#5a544b}
+.album .acts{margin-top:28px}
+.cover-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;direction:ltr;font:700 13px/1 var(--mono)}
+.cover-top svg{width:34px;height:34px}
+.cover{position:relative;width:min(80%,440px);aspect-ratio:1;margin-inline:0 auto}
+.cover .vin{position:absolute;top:4%;left:4%;width:92%;height:92%;transform:translateX(-24%);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+@media(hover:hover){.cover:hover .vin{transform:translateX(-34%) rotate(-40deg)}}
+.cover .art{position:absolute;inset:0;box-shadow:0 34px 50px -34px rgba(0,0,0,.65)}
+.cover .art svg{width:100%;height:100%}
+.sticker{position:absolute;top:-5%;right:-5%;width:30%;aspect-ratio:1;display:grid;place-content:center;gap:2px;text-align:center;border-radius:50%;background:var(--coral);color:var(--ink);transform:rotate(10deg);box-shadow:0 8px 16px -8px rgba(0,0,0,.55)}
+.sticker b{font-weight:900;font-size:clamp(14px,1.7vw,20px);line-height:1.2}
+.sticker small{font:400 clamp(12px,1.2vw,15px)/1 var(--en);letter-spacing:.04em}
+@media(max-width:860px){.al-grid{grid-template-columns:minmax(0,1fr)}.cover{width:min(76%,400px)}}
+@media(max-width:420px){.tl{grid-template-columns:minmax(0,1fr)}}
+
+.disco{background:var(--coal2)}
+.outline{color:transparent;-webkit-text-stroke:1.5px var(--cream)}
+.dh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end;margin-top:clamp(24px,3vw,40px)}
+.dh .lead{margin-top:10px;color:var(--mute)}
+.plat{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:900px){.dh{grid-template-columns:minmax(0,1fr)}}
+.crate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 18px;margin-top:clamp(28px,4vw,52px)}
+.rel{display:block;text-decoration:none;color:var(--cream)}
+.rel .slv{position:relative;margin-top:14%}
+.rel .vin{position:absolute;top:0;left:7%;width:86%;height:auto;aspect-ratio:1;transform:translateY(-12%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+@media(hover:hover){.rel:hover .vin{transform:translateY(-30%)}}
+.rel:focus-visible .vin{transform:translateY(-30%)}
+.rel .art{position:relative;aspect-ratio:1;box-shadow:0 22px 30px -22px rgba(0,0,0,.9)}
+.rel .art svg{width:100%;height:100%}
+.rel h3{margin-top:14px;font:400 22px/1.1 var(--en);text-transform:uppercase;letter-spacing:.01em;text-align:right}
+.rel p{margin-top:6px;font-size:14px;line-height:1.6;color:var(--mute)}
+.rel.big{grid-column:span 2;grid-row:span 2}
+.rel.big .slv{margin-top:8%}
+.rel.big h3{font-size:40px}
+.rel.big p{font-size:16px}
+.crate-cap{margin-top:30px;font-size:13px;color:var(--mute)}
+@media(max-width:900px){.crate{grid-template-columns:repeat(3,minmax(0,1fr))}.rel.big{grid-column:1/-1;grid-row:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}}
+@media(max-width:600px){.crate{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.rel.big{grid-template-columns:minmax(0,1fr)}.rel h3{font-size:19px}.rel.big h3{font-size:32px}}
+
+.faq{background:var(--coal)}
+.fq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
+.fq .big{font-size:clamp(96px,13vw,190px);line-height:.84;color:var(--coral)}
+.fq .h2{margin-top:18px}
+.fq .lead{margin-top:10px;color:var(--mute)}
+.qa{border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa details[open]{outline:1px solid var(--cream);outline-offset:-1px;background:var(--coal2)}
+.qa summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:14px 16px;list-style:none;font-weight:800;font-size:18px;line-height:1.5;cursor:pointer}
+.qa summary::-webkit-details-marker{display:none}
+.qa details[open] summary{color:var(--coral)}
+.pm{position:relative;width:16px;height:16px;flex:none}
+.pm::before,.pm::after{content:"";position:absolute;inset:7px 0 auto;height:2px;background:currentColor;transition:transform .25s}
+.pm::after{transform:rotate(90deg)}
+details[open] .pm::after{transform:rotate(0)}
+.qa .a{padding:0 16px 20px;color:var(--mute);line-height:1.9}
+@media(max-width:860px){.fq{grid-template-columns:minmax(0,1fr)}}
+
+.foot{overflow:hidden;padding:clamp(48px,6vw,88px) var(--gut) 0;background:var(--coral);color:var(--ink)}
+.fcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.fcols h3{margin-bottom:8px;font-weight:900;font-size:15px}
+.fcols a{display:block;width:fit-content;padding:7px 0;text-decoration:none;font-weight:700;font-size:16px;line-height:1.5}
+.fcols a:hover{text-decoration:underline;text-underline-offset:4px}
+.fcols a span{font-weight:500}
+@media(max-width:600px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}.fcols>div:last-child{grid-column:1/-1}}
+.fbot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;padding-top:16px;border-top:2px solid var(--ink);font-weight:700;font-size:14px}
+.fbot a{text-decoration:none}
+.fname{margin-top:28px;transform:translateY(14%)}
+.fname .o{color:transparent;-webkit-text-stroke:2px var(--ink)}
+
+.sheet{position:fixed;inset:0;z-index:60;display:none}
+.sheet.open{display:block}
+.scrim{position:absolute;inset:0;background:rgba(12,11,10,.74)}
+.panel{position:absolute;inset:auto 0 0;margin-inline:auto;width:min(560px,100%);max-height:92svh;overflow:auto;overscroll-behavior:contain;background:var(--coal);color:var(--cream);border-top:5px solid var(--coral);animation:rise .35s cubic-bezier(.2,.7,.2,1)}
+@media(min-width:700px){.panel{inset:0;margin:auto;height:fit-content;max-height:88svh;border:1px solid var(--line);border-top:5px solid var(--coral)}}
+@keyframes rise{from{opacity:0;translate:0 40px}}
+.ph{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:64px minmax(0,1fr) 44px;gap:14px;align-items:center;padding:16px 20px;background:var(--coal);border-bottom:1px solid var(--line)}
+.ph .th{display:grid;place-items:center;width:64px;height:64px;background:var(--coal2)}
+.ph .th svg{width:90%;height:90%}
+.ph .k{font:400 16px/1 var(--en);color:var(--coral);text-align:right}
+.ph h2{font-weight:900;font-size:20px;line-height:1.4}
+.ph .pr{font-weight:700;font-size:15px;color:var(--mute)}
+.ph .x{width:44px;height:44px;border:2px solid var(--line);background:none;font-size:24px;line-height:1;color:var(--cream)}
+.co{padding:4px 20px 0}
+.co fieldset{margin:0;padding:18px 0;border:0;border-bottom:1px dashed var(--line)}
+.co fieldset[hidden]{display:none}
+.co legend{float:right;width:100%;margin:0 0 12px;padding:0;font-weight:900;font-size:15px}
+.co legend+*{clear:both}
+.pay{display:flex;align-items:center;gap:14px;padding:14px;border:2px solid var(--coral);background:rgba(255,95,46,.08)}
+.pay i{width:12px;height:12px;flex:none;border-radius:50%;background:var(--coral);box-shadow:0 0 0 4px var(--coal),0 0 0 6px var(--coral)}
+.pay b{display:block;font-weight:800}
+.pay small{font-size:14px;color:var(--mute)}
+.f{display:block;margin-bottom:14px}
+.f>span{display:block;margin-bottom:6px;font-weight:700;font-size:14px}
+.f input,.f select,.f textarea{width:100%;min-height:50px;padding:12px 14px;border:1px solid rgba(239,230,204,.3);border-radius:0;background:var(--coal2);color:var(--cream);font-size:16px}
+.f textarea{min-height:92px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--coral);outline:none;box-shadow:0 0 0 2px rgba(255,95,46,.35)}
+.f [aria-invalid=true]{border-color:#ff8a66}
+.f em,.co em{display:block;margin-top:6px;font-style:normal;font-size:13px;color:#ff9b7d}
+.f em:empty,.co em:empty{display:none}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;gap:8px;direction:ltr;justify-content:flex-end}
+.chips label{position:relative}
+.chips input{position:absolute;inset:0;opacity:0;margin:0}
+.chips span{display:grid;place-items:center;min-width:56px;height:48px;border:2px solid rgba(239,230,204,.3);font:700 15px/1 var(--mono)}
+.chips input:checked+span{background:var(--coral);border-color:var(--coral);color:var(--ink)}
+.chips input:focus-visible+span{outline:2px solid var(--cream);outline-offset:2px}
+.hint{margin-top:6px;font-size:13px;color:var(--mute)}
+.policy{margin:16px 0;font-size:13px;line-height:1.8;color:var(--mute)}
+.pf{position:sticky;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 -20px;padding:14px 20px;background:var(--coal);border-top:1px solid var(--line)}
+.pf small{display:block;font-size:13px;color:var(--mute)}
+.pf b{font-weight:900;font-size:20px;white-space:nowrap}
+.done{padding:28px 20px 26px}
+.done .en{font-size:48px;line-height:1;color:var(--coral)}
+.done h3{margin:14px 0 8px;font-weight:900;font-size:22px}
+.done p{margin-bottom:22px;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spin,.track,.panel{animation:none}.cover .vin,.rel .vin{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-arr" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></symbol>
+<symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></symbol>
+<symbol id="vin" viewBox="0 0 100 100"><circle cx="50" cy="50" r="49.5" fill="#0e0d0c"/><g fill="none" stroke="#34302b" stroke-width=".55"><circle cx="50" cy="50" r="22"/><circle cx="50" cy="50" r="25"/><circle cx="50" cy="50" r="28"/><circle cx="50" cy="50" r="31.5"/><circle cx="50" cy="50" r="34.5"/><circle cx="50" cy="50" r="37.5"/><circle cx="50" cy="50" r="41"/><circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="47"/></g><path d="M50 50 15.4 25.2A42.5 42.5 0 0 1 29.6 12.6Z" fill="#fff" opacity=".07"/><circle cx="50" cy="50" r="17" fill="#ff5f2e"/><circle cx="50" cy="50" r="13" fill="none" stroke="#1a1917" stroke-width=".5" opacity=".5"/><circle cx="50" cy="50" r="2.2" fill="#221f1c"/></symbol>
+<symbol id="p-digital" viewBox="0 0 200 150"><path d="M56 12h62l26 26v100H56z" fill="currentColor" fill-opacity=".06" stroke="currentColor" stroke-width="2"/><path d="M118 12v26h26" fill="none" stroke="currentColor" stroke-width="2"/><g fill="#ff5f2e"><rect x="70" y="71" width="4" height="18"/><rect x="78" y="63" width="4" height="34"/><rect x="86" y="55" width="4" height="50"/><rect x="94" y="67" width="4" height="26"/><rect x="102" y="51" width="4" height="58"/><rect x="110" y="61" width="4" height="38"/><rect x="118" y="66" width="4" height="28"/><rect x="126" y="73" width="4" height="14"/></g><text x="100" y="128" text-anchor="middle" direction="ltr" font-family="Space Mono,monospace" font-size="11" font-weight="700" fill="currentColor">WAV / MP3</text></symbol>
+<symbol id="p-cd" viewBox="0 0 200 150"><circle cx="124" cy="75" r="50" fill="#d8d0bd"/><g fill="none" stroke="#1a1917" stroke-opacity=".14"><circle cx="124" cy="75" r="30"/><circle cx="124" cy="75" r="38"/><circle cx="124" cy="75" r="45"/></g><path d="M124 75 88 40A50 50 0 0 1 108 28Z" fill="#fff" opacity=".35"/><circle cx="124" cy="75" r="18" fill="#ff5f2e"/><circle cx="124" cy="75" r="6" fill="#221f1c"/><rect x="36" y="22" width="106" height="106" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-width="2"/><path d="M48 22v106" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="p-vip" viewBox="0 0 200 150"><g transform="rotate(-8 74 52)"><rect x="42" y="30" width="64" height="40" rx="3" fill="#2d2a26" stroke="currentColor" stroke-width="1.5"/><rect x="52" y="39" width="44" height="15" fill="#efe6cc"/><circle cx="62" cy="46.5" r="4.5" fill="#2d2a26"/><circle cx="86" cy="46.5" r="4.5" fill="#2d2a26"/></g><circle cx="130" cy="42" r="27" fill="#d8d0bd" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="42" r="10" fill="#ff5f2e"/><circle cx="130" cy="42" r="3" fill="#221f1c"/><path d="M152 62 166 38l22 9-7 20z" fill="#0f0e0d" stroke="currentColor" stroke-width="1.5"/><rect x="24" y="60" width="152" height="76" fill="#ff5f2e"/><rect x="24" y="60" width="152" height="9" fill="#1a1917" opacity=".25"/><text x="100" y="111" text-anchor="middle" direction="ltr" font-family="Anton,Impact,sans-serif" font-size="32" letter-spacing="1" fill="#1a1917">AHOOD</text><text x="100" y="127" text-anchor="middle" direction="ltr" font-family="Space Mono,monospace" font-size="9" font-weight="700" fill="#1a1917">VIP BOX</text></symbol>
+<symbol id="p-tee" viewBox="0 0 200 150"><path d="M88 12c4 10 20 10 24 0l18 6 34 26-14 20-14-8v82H64V56l-14 8-14-20 34-26z" fill="#0f0e0d" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><text x="100" y="84" text-anchor="middle" direction="ltr" font-family="Anton,Impact,sans-serif" font-size="22" letter-spacing="1" fill="#ff5f2e">AHOOD</text><path d="M100 94v16M93 98l14 8M93 106l14-8" stroke="#ff5f2e" stroke-width="2.6" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="bar" id="bar">
+<a class="logo" href="#top"><b dir="ltr">AHOOD</b><span>عیهود</span></a>
+<nav class="nav" aria-label="بخش‌های صفحه">
+<a href="#preorder">پیش‌خرید</a><a href="#album">آلبوم جدید</a><a href="#music">آهنگ‌ها</a><a href="#faq">پرسش‌ها</a>
+</nav>
+<a class="btn fill sm cta" href="#preorder">پیش‌خرید<svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+<button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu"><i></i><span class="vh">منو</span></button>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="منو">
+<button class="x" type="button" data-menu-close aria-label="بستن منو">×</button>
+<a href="#preorder" data-menu-close>پیش‌خرید<small dir="ltr">PRE-ORDER</small></a>
+<a href="#album" data-menu-close>آلبوم جدید<small dir="ltr">NEW ALBUM</small></a>
+<a href="#music" data-menu-close>آهنگ‌ها<small dir="ltr">MUSIC</small></a>
+<a href="#faq" data-menu-close>پرسش‌ها<small dir="ltr">FAQ</small></a>
+<a class="btn ink" href="#preorder" data-menu-close>پیش‌خرید آلبوم<svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+<div class="soc"><a href="https://www.instagram.com/ahoodisme" target="_blank" rel="noopener">Instagram</a><a href="https://open.spotify.com/artist/6RI9dCO9scZq1ZaEsNj0FK" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/artist/ahood/1551558067" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/@ahoodism" target="_blank" rel="noopener">YouTube</a><a href="https://soundcloud.com/ahoodism" target="_blank" rel="noopener">SoundCloud</a><a href="https://x.com/ahoodism" target="_blank" rel="noopener">X</a></div>
+</div>
+
+<main>
+<section class="hero" id="top">
+<div class="wrap">
+<h1 class="fitbox" dir="ltr"><span class="fit en">AHOOD</span></h1>
+<div class="hero-row">
+<div class="copy">
+<h2 class="h2">آلبوم جدید عیهود در راه است</h2>
+<p class="lead">نسخه‌ی دیجیتال، CD یا پک VIP را از همین حالا پیش‌خرید کن. فایل کامل آلبوم روز انتشار به ایمیلت می‌رسد.</p>
+<div class="acts"><a class="btn fill" href="#preorder">پیش‌خرید<svg aria-hidden="true"><use href="#i-arr"/></svg></a><a class="btn line" href="#music">آهنگ‌های عیهود</a></div>
+<p class="note">پیش‌نمایش طراحی؛ کاور، نسخه‌ها، قیمت‌ها و پرسش‌ها نمونه‌اند.</p>
+</div>
+</div>
+</div>
+<svg class="rec" viewBox="0 0 600 600" aria-hidden="true" focusable="false">
+<defs>
+<clipPath id="ct"><rect width="600" height="300"/></clipPath>
+<clipPath id="cb"><rect y="300" width="600" height="300"/></clipPath>
+<g id="gr" fill="none"></g>
+<path id="lp" d="M300 300m-80 0a80 80 0 1 1 160 0a80 80 0 1 1-160 0"/>
+<g id="lbl">
+<text direction="ltr" font-family="Anton,Impact,sans-serif" font-size="13" letter-spacing="2"><textPath href="#lp" textLength="496" lengthAdjust="spacing">AHOOD • SIDE A • 33⅓ RPM • STEREO • AHOOD • SIDE A • 33⅓ RPM • STEREO •</textPath></text>
+<text x="300" y="302" text-anchor="middle" font-family="IRANSansX,Tahoma,sans-serif" font-weight="900" font-size="40">عیهود</text>
+<text x="300" y="336" text-anchor="middle" direction="ltr" font-family="Anton,Impact,sans-serif" font-size="20" letter-spacing="4">AHOOD</text>
+</g>
+</defs>
+<g clip-path="url(#ct)">
+<use href="#gr" style="stroke:var(--coral);stroke-width:1.2"/>
+<circle cx="300" cy="300" r="291" fill="none" style="stroke:var(--coral)" stroke-width="3"/>
+<path d="M196.63 262.38 31.25 202.19A286 286 0 0 1 62.91 140.07L208.81 238.49A110 110 0 0 0 196.63 262.38Z" style="fill:var(--cream)" opacity=".08"/>
+<circle cx="300" cy="300" r="104" style="fill:var(--coral)"/>
+<g class="spin" style="fill:var(--coal)"><use href="#lbl"/></g>
+<circle cx="300" cy="300" r="7" style="fill:var(--coal)"/>
+</g>
+<g clip-path="url(#cb)">
+<use href="#gr" style="stroke:var(--ink);stroke-width:1.2"/>
+<circle cx="300" cy="300" r="291" fill="none" style="stroke:var(--ink)" stroke-width="3"/>
+<path d="M403.37 337.62 568.75 397.81A286 286 0 0 1 537.09 459.93L391.19 361.51A110 110 0 0 0 403.37 337.62Z" style="fill:var(--ink)" opacity=".16"/>
+<circle cx="300" cy="300" r="104" style="fill:var(--ink)"/>
+<g class="spin" style="fill:var(--coral)"><use href="#lbl"/></g>
+<circle cx="300" cy="300" r="7" style="fill:var(--coral)"/>
+</g>
+</svg>
+</section>
+
+<section class="po band" id="preorder" aria-labelledby="po-t">
+<div class="wrap">
+<div class="po-head">
+<div>
+<div class="fitbox" dir="ltr" aria-hidden="true"><span class="fit en">PRE-ORDER</span></div>
+<h2 class="h2" id="po-t">پیش‌خرید آلبوم جدید</h2>
+<p>یک نسخه را انتخاب کن؛ همه‌ی خریدارها نسخه‌ی دیجیتال را هم می‌گیرند.</p>
+</div>
+</div>
+<div class="eds">
+<article class="ed">
+<div class="pic"><svg viewBox="0 0 200 150" aria-hidden="true"><use href="#p-digital" width="200" height="150"/></svg></div>
+<div class="body">
+<p class="k" dir="ltr">DIGITAL</p>
+<h3>دیجیتال</h3>
+<p>فایل کامل آلبوم با کیفیت WAV و MP3؛ روز انتشار به ایمیلت می‌رسد.</p>
+<div class="row"><p class="price">۸۹۰٬۰۰۰<small>تومان</small></p><button class="btn fill sm" type="button" data-buy="digital">خرید<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div>
+</div>
+</article>
+<article class="ed">
+<div class="pic"><svg viewBox="0 0 200 150" aria-hidden="true"><use href="#p-cd" width="200" height="150"/></svg></div>
+<div class="body">
+<p class="k" dir="ltr">CD</p>
+<h3>فیزیکی</h3>
+<p>CD آلبوم در قاب اختصاصی، همراه با نسخه‌ی دیجیتال.</p>
+<div class="row"><p class="price">۱٬۶۹۰٬۰۰۰<small>تومان</small></p><button class="btn fill sm" type="button" data-buy="cd">خرید<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div>
+</div>
+</article>
+<article class="ed vip">
+<div class="pic"><span class="tag">ویژه</span><svg viewBox="0 0 200 150" aria-hidden="true"><use href="#p-vip" width="200" height="150"/></svg></div>
+<div class="body">
+<p class="k" dir="ltr">VIP BOX</p>
+<h3>پک VIP</h3>
+<p>باکس ویژه با CD، نوار کاست و تیشرت اختصاصی آلبوم.</p>
+<div class="sizes" aria-label="سایزها"><span>M</span><span>L</span><span>XL</span></div>
+<div class="row"><p class="price">۶٬۹۰۰٬۰۰۰<small>تومان</small></p><button class="btn ink sm" type="button" data-buy="vip">خرید<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div>
+</div>
+</article>
+<article class="ed">
+<div class="pic"><svg viewBox="0 0 200 150" aria-hidden="true"><use href="#p-tee" width="200" height="150"/></svg></div>
+<div class="body">
+<p class="k" dir="ltr">T-SHIRT</p>
+<h3>تیشرت</h3>
+<p>تیشرت مشکی آلبوم با چاپ محدود؛ بدون خرید آلبوم هم می‌شود سفارش داد.</p>
+<div class="sizes" aria-label="سایزها"><span>M</span><span>L</span><span>XL</span></div>
+<div class="row"><p class="price">۲٬۹۰۰٬۰۰۰<small>تومان</small></p><button class="btn fill sm" type="button" data-buy="tee">خرید<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div>
+</div>
+</article>
+</div>
+<ul class="trust">
+<li><b>پرداخت آنلاین تومانی</b><span>با همه‌ی کارت‌های بانکی ایران</span></li>
+<li><b>ارسال پستی</b><span>برای CD، پک VIP و تیشرت، بعد از پایان پیش‌فروش</span></li>
+<li><b>نسخه‌ی دیجیتال برای همه</b><span>لینک دانلود روز انتشار ایمیل می‌شود</span></li>
+</ul>
+</div>
+</section>
+
+<div class="strip" aria-hidden="true">
+<div class="track">
+<span>AHOOD</span><svg><use href="#i-star"/></svg><span dir="rtl">پیش‌خرید آلبوم جدید</span><svg><use href="#i-star"/></svg><span>NEW ALBUM</span><svg><use href="#i-star"/></svg><span dir="rtl">عیهود</span><svg><use href="#i-star"/></svg><span>PRE-ORDER</span><svg><use href="#i-star"/></svg>
+<span>AHOOD</span><svg><use href="#i-star"/></svg><span dir="rtl">پیش‌خرید آلبوم جدید</span><svg><use href="#i-star"/></svg><span>NEW ALBUM</span><svg><use href="#i-star"/></svg><span dir="rtl">عیهود</span><svg><use href="#i-star"/></svg><span>PRE-ORDER</span><svg><use href="#i-star"/></svg>
+</div>
+</div>
+
+<section class="album band" id="album" aria-labelledby="al-t">
+<div class="wrap al-grid">
+<div>
+<svg class="star" aria-hidden="true"><use href="#i-star"/></svg>
+<div class="fitbox al-word" dir="ltr" aria-hidden="true"><span class="fit en">NEW ALBUM</span></div>
+<h2 class="h2" id="al-t">آلبوم جدید عیهود</h2>
+<p class="lead">اسم آلبوم، کاور و ترک‌لیست روز رونمایی اعلام می‌شود؛ تا آن روز می‌توانی نسخه‌ی دلخواهت را پیش‌خرید کنی.</p>
+<div class="tl" aria-label="ترک‌لیست هنوز اعلام نشده">
+<div class="side"><h3>SIDE A</h3><ol><li><b>A1</b><i style="width:72%"></i></li><li><b>A2</b><i style="width:54%"></i></li><li><b>A3</b><i style="width:86%"></i></li><li><b>A4</b><i style="width:62%"></i></li><li><b>A5</b><i style="width:78%"></i></li></ol></div>
+<div class="side"><h3>SIDE B</h3><ol><li><b>B1</b><i style="width:58%"></i></li><li><b>B2</b><i style="width:90%"></i></li><li><b>B3</b><i style="width:66%"></i></li><li><b>B4</b><i style="width:80%"></i></li><li><b>B5</b><i style="width:48%"></i></li></ol></div>
+</div>
+<p class="tl-cap">ترک‌لیست تا روز رونمایی مخفی می‌ماند.</p>
+<div class="acts"><a class="btn ink" href="#preorder">پیش‌خرید آلبوم<svg aria-hidden="true"><use href="#i-arr"/></svg></a></div>
+</div>
+<div class="cover-col">
+<div class="cover-top" aria-hidden="true"><span>OUT SOON</span><svg><use href="#i-out"/></svg></div>
+<div class="cover">
+<svg class="vin" viewBox="0 0 100 100" aria-hidden="true"><use href="#vin" width="100" height="100"/></svg>
+<div class="art"><svg viewBox="0 0 400 400" role="img" aria-label="طرح نمونه‌ی کاور آلبوم"><rect width="400" height="400" fill="#1a1917"/><circle cx="292" cy="118" r="150" fill="#ff5f2e"/><g fill="none" stroke="#1a1917" stroke-width="2"><circle cx="292" cy="118" r="26"/><circle cx="292" cy="118" r="40"/><circle cx="292" cy="118" r="54"/><circle cx="292" cy="118" r="68"/><circle cx="292" cy="118" r="82"/><circle cx="292" cy="118" r="96"/><circle cx="292" cy="118" r="110"/><circle cx="292" cy="118" r="124"/><circle cx="292" cy="118" r="138"/></g><circle cx="292" cy="118" r="7" fill="#1a1917"/><text x="26" y="44" direction="ltr" font-family="Space Mono,monospace" font-size="13" font-weight="700" fill="#efe6cc">NEW ALBUM</text><text x="330" y="294" text-anchor="middle" font-family="IRANSansX,Tahoma,sans-serif" font-weight="900" font-size="34" fill="#efe6cc">عیهود</text><text x="24" y="378" direction="ltr" font-family="Anton,Impact,sans-serif" font-size="96" letter-spacing="2" fill="#efe6cc">AHOOD</text></svg></div>
+<div class="sticker" aria-hidden="true"><b>پیش‌خرید</b><small dir="ltr">PRE-ORDER</small></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="disco band" id="music" aria-labelledby="mu-t">
+<div class="wrap">
+<div class="fitbox" dir="ltr" aria-hidden="true"><span class="fit en outline">DISCOGRAPHY</span></div>
+<div class="dh">
+<div>
+<h2 class="h2" id="mu-t">آهنگ‌های عیهود</h2>
+<p class="lead">از آلبوم Khalafe Shar'E تا تازه‌ترین تک‌آهنگ‌ها. روی هر کاور بزن و گوش بده.</p>
+</div>
+<div class="plat">
+<a class="btn line sm" href="https://open.spotify.com/artist/6RI9dCO9scZq1ZaEsNj0FK" target="_blank" rel="noopener">Spotify<svg aria-hidden="true"><use href="#i-out"/></svg></a>
+<a class="btn line sm" href="https://music.apple.com/us/artist/ahood/1551558067" target="_blank" rel="noopener">Apple Music<svg aria-hidden="true"><use href="#i-out"/></svg></a>
+<a class="btn line sm" href="https://www.youtube.com/@ahoodism" target="_blank" rel="noopener">YouTube<svg aria-hidden="true"><use href="#i-out"/></svg></a>
+<a class="btn line sm" href="https://soundcloud.com/ahoodism" target="_blank" rel="noopener">SoundCloud<svg aria-hidden="true"><use href="#i-out"/></svg></a>
+</div>
+</div>
+<div class="crate" id="crate"></div>
+<p class="crate-cap">فهرست آلبوم و تک‌آهنگ‌ها از صفحه‌ی عیهود در Apple Music است؛ طرح کاورها نمونه‌اند.</p>
+</div>
+</section>
+
+<section class="faq band" id="faq" aria-labelledby="fq-t">
+<div class="wrap fq">
+<div>
+<p class="big en" dir="ltr" aria-hidden="true">FAQ</p>
+<h2 class="h2" id="fq-t">پرسش‌های پرتکرار</h2>
+<p class="lead">درباره‌ی پیش‌خرید، ارسال و نسخه‌های آلبوم.</p>
+</div>
+<div class="qa">
+<details name="qa" open><summary>آلبوم در چه نسخه‌هایی عرضه می‌شود؟<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>سه نسخه دارد: دیجیتال با فایل WAV و MP3، CD در قاب اختصاصی، و پک VIP که CD، نوار کاست و تیشرت اختصاصی را با هم دارد. تیشرت جدا هم فروخته می‌شود.</p></div></details>
+<details name="qa"><summary>نسخه‌ی فیزیکی کی به دستم می‌رسد؟<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>ارسال بعد از پایان پیش‌فروش شروع می‌شود. همه‌ی سفارش‌ها با هم آماده و به آدرسی که ثبت کرده‌ای پست می‌شوند.</p></div></details>
+<details name="qa"><summary>با خرید CD یا VIP، نسخه‌ی دیجیتال هم می‌گیرم؟<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>بله. لینک دانلود آلبوم روز انتشار برای همه‌ی خریدارها ایمیل می‌شود، هر نسخه‌ای که خریده باشند.</p></div></details>
+<details name="qa"><summary>می‌شود سفارش را لغو یا عوض کرد؟<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>نه. بعد از پرداخت، لغو یا تعویض ممکن نیست؛ قبل از پرداخت نسخه، سایز و آدرس را با دقت چک کن.</p></div></details>
+<details name="qa"><summary>تیشرت را بدون آلبوم هم می‌شود خرید؟<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>بله. تیشرت جدا از نسخه‌های آلبوم فروخته می‌شود و برای سفارشش لازم نیست آلبوم بخری.</p></div></details>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="foot">
+<div class="wrap">
+<div class="fcols">
+<div><h3>گوش بده</h3><a href="https://open.spotify.com/artist/6RI9dCO9scZq1ZaEsNj0FK" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/artist/ahood/1551558067" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/@ahoodism" target="_blank" rel="noopener">YouTube</a><a href="https://soundcloud.com/ahoodism" target="_blank" rel="noopener">SoundCloud</a></div>
+<div><h3>دنبال کن</h3><a href="https://www.instagram.com/ahoodisme" target="_blank" rel="noopener" dir="ltr">Instagram <span>@ahoodisme</span></a><a href="https://x.com/ahoodism" target="_blank" rel="noopener" dir="ltr">X <span>@ahoodism</span></a></div>
+<div><h3>همین صفحه</h3><a href="#preorder">پیش‌خرید</a><a href="#album">آلبوم جدید</a><a href="#music">آهنگ‌ها</a><a href="#faq">پرسش‌ها</a></div>
+</div>
+<div class="fbot"><span dir="ltr">© 2026 AHOOD</span><a href="#top">بالای صفحه ↑</a></div>
+<div class="fitbox fname" dir="ltr" aria-hidden="true"><span class="fit en">AHOOD<span class="o">ISM</span></span></div>
+</div>
+</footer>
+
+<div class="sheet" id="sheet">
+<div class="scrim" data-close></div>
+<div class="panel" role="dialog" aria-modal="true" aria-labelledby="sh-t">
+<div class="ph">
+<span class="th"><svg viewBox="0 0 200 150" aria-hidden="true"><use id="sh-u" href="#p-digital" width="200" height="150"/></svg></span>
+<div><p class="k" id="sh-k" dir="ltr">DIGITAL</p><h2 id="sh-t">دیجیتال</h2><p class="pr"><span id="sh-p">۸۹۰٬۰۰۰</span> تومان</p></div>
+<button class="x" type="button" data-close aria-label="بستن">×</button>
+</div>
+<form class="co" id="co" novalidate>
+<fieldset><legend>روش پرداخت</legend><div class="pay"><i aria-hidden="true"></i><span><b>پرداخت آنلاین تومانی</b><small>با کارت بانکی ایران از درگاه پرداخت</small></span></div></fieldset>
+<fieldset><legend>مشخصات خریدار</legend>
+<div>
+<label class="f"><span>نام و نام خانوادگی</span><input id="f-name" name="name" autocomplete="off"><em id="e-name"></em></label>
+<div class="two">
+<label class="f"><span>شماره موبایل</span><input id="f-phone" name="phone" inputmode="tel" dir="ltr" placeholder="09xx xxx xxxx" autocomplete="off"><em id="e-phone"></em></label>
+<label class="f"><span>ایمیل</span><input id="f-email" name="email" type="email" inputmode="email" dir="ltr" placeholder="name@email.com" autocomplete="off"><em id="e-email"></em></label>
+</div>
+<p class="hint">لینک دانلود آلبوم و جزئیات سفارش به همین ایمیل فرستاده می‌شود.</p>
+</div>
+</fieldset>
+<fieldset id="fs-size"><legend>سایز</legend>
+<div>
+<div class="chips"><label><input type="radio" name="size" value="M"><span>M</span></label><label><input type="radio" name="size" value="L"><span>L</span></label><label><input type="radio" name="size" value="XL"><span>XL</span></label></div>
+<em id="e-size"></em>
+</div>
+</fieldset>
+<fieldset id="fs-ship"><legend>آدرس ارسال</legend>
+<div>
+<div class="two">
+<label class="f"><span>استان</span><select id="f-prov" name="province"><option value="">انتخاب استان</option></select><em id="e-prov"></em></label>
+<label class="f"><span>شهر</span><input id="f-city" name="city" autocomplete="off"><em id="e-city"></em></label>
+</div>
+<label class="f"><span>آدرس کامل پستی</span><textarea id="f-addr" name="address" rows="3" placeholder="خیابان، کوچه، پلاک، واحد" autocomplete="off"></textarea><em id="e-addr"></em></label>
+<label class="f"><span>کد پستی</span><input id="f-post" name="postcode" inputmode="numeric" dir="ltr" maxlength="12" placeholder="1234567890" autocomplete="off"><em id="e-post"></em></label>
+</div>
+</fieldset>
+<fieldset><legend>مبلغ پرداخت</legend>
+<div>
+<label class="f"><span>مبلغ (تومان)</span><input id="f-amt" name="amount" inputmode="numeric" dir="ltr" autocomplete="off"><em id="e-amt"></em></label>
+<p class="hint" id="amt-h"></p>
+</div>
+</fieldset>
+<p class="policy">بعد از پرداخت، لغو یا تعویض سفارش ممکن نیست؛ قبل از پرداخت نسخه، سایز و آدرس را چک کن.</p>
+<div class="pf"><div><small>قابل پرداخت</small><b id="sh-tot">۸۹۰٬۰۰۰ تومان</b></div><button class="btn fill" type="submit">پرداخت<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div>
+</form>
+<div class="done" id="done" hidden>
+<p class="en" dir="ltr">PREVIEW</p>
+<h3 id="done-t" tabindex="-1">فرم درست پر شد</h3>
+<p>این فقط پیش‌نمایش طراحی است و هیچ اطلاعاتی ارسال یا ذخیره نشد. در سایت اصلی، این دکمه خریدار را به درگاه پرداخت می‌برد و بعد از پرداخت، کد رهگیری و رسید ایمیلی می‌گیرد.</p>
+<button class="btn fill" type="button" data-close>باشه</button>
+</div>
+</div>
+</div>
+
+<script>
+{
+const $=(s,c=document)=>c.querySelector(s);
+const $$=(s,c=document)=>Array.from(c.querySelectorAll(s));
+const root=document.documentElement;
+const FA='۰۱۲۳۴۵۶۷۸۹';
+const fa=n=>String(n).replace(/\d/g,d=>FA[+d]);
+const latin=s=>String(s).replace(/[۰-۹]/g,d=>FA.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+const money=n=>fa(String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'٬'));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const gr=document.getElementById('gr');
+if(gr){let s='';for(let r=118,i=0;r<=284;r+=6,i++){if(i%7===6)continue;s+='<circle cx="300" cy="300" r="'+r+'" vector-effect="non-scaling-stroke"/>';}gr.innerHTML=s;}
+
+const AM='https://music.apple.com/us/artist/ahood/1551558067';
+const SC='https://soundcloud.com/ahoodism/';
+const REL=[
+{t:"Khalafe Shar'E",y:2021,k:'album',u:AM},
+{t:'HEYF',y:2026,f:'Ermia',u:SC+'heyf'},
+{t:'FARAAR',y:2026,u:SC+'faraar'},
+{t:'HASH TO BLUNT',y:2026,u:SC+'hash-to-blunt'},
+{t:'INJOORI NEMIMOONE',y:2026,u:SC+'injoori-nemimoone'},
+{t:'Beraar',y:2026,u:SC+'beraar'},
+{t:'Yavare Hamishe Momen',y:2025,f:'Sargijeh',u:SC+'yavare-hamishe-momen'},
+{t:'FILAAN',y:2025,u:SC+'filaan'},
+{t:'DOPE Freestyle',y:2025,u:SC+'dope-freestyle'},
+{t:'Electra',y:2025,u:SC+'electra'},
+{t:'B2B',y:2025,u:SC+'b2b'},
+{t:'Hichki Radif Nist',y:2025,u:AM},
+{t:'Flop',y:2024,u:AM}
+];
+const PAL=[['#ff5f2e','#1a1917','#efe6cc'],['#1a1917','#ff5f2e','#efe6cc'],['#ebe6dc','#1a1917','#ff5f2e'],['#2d2a26','#efe6cc','#ff5f2e'],['#efe6cc','#d9461a','#1a1917'],['#d9461a','#efe6cc','#1a1917']];
+const sleeve=(r,i)=>{
+const [bg,fg,ac]=PAL[i%PAL.length];
+const m=(i+Math.floor(i/6))%6;
+const T=r.t.toUpperCase();
+const fs=Math.min(22,86/(T.length*.5));
+let g='';
+if(m===0){let c='';for(let k=8;k<=50;k+=6)c+='<circle cx="70" cy="34" r="'+k+'"/>';g='<g fill="none" stroke="'+fg+'" stroke-width=".8">'+c+'</g><circle cx="70" cy="34" r="5" fill="'+ac+'"/><circle cx="70" cy="34" r="1.2" fill="'+bg+'"/>';}
+else if(m===1){g='<path d="M0 52 100 12v20L0 72z" fill="'+fg+'"/><path d="M0 44 100 4v3L0 47z" fill="'+ac+'"/>';}
+else if(m===2){let d='';for(let y=0;y<8;y++)for(let x=0;x<10;x++){const rr=3.8-Math.hypot(x*10+5-90,y*10+5-8)/24;if(rr>.35)d+='<circle cx="'+(x*10+5)+'" cy="'+(y*10+5)+'" r="'+rr.toFixed(2)+'"/>';}g='<g fill="'+fg+'">'+d+'</g>';}
+else if(m===3){let d='';for(let k=-4;k<16;k++)d+='<path d="M'+(k*9)+' 0l-30 62"/>';g='<clipPath id="cl'+i+'"><rect width="100" height="62"/></clipPath><g clip-path="url(#cl'+i+')" stroke="'+fg+'" stroke-width="3.2">'+d+'</g><rect y="64" width="100" height="2" fill="'+ac+'"/>';}
+else if(m===4){g='<g stroke="'+fg+'" stroke-width="11" stroke-linecap="round"><path d="M50 12v52M27.5 25l45 26M27.5 51l45-26"/></g><circle cx="50" cy="38" r="6" fill="'+ac+'"/>';}
+else{let d='';for(let k=0;k<5;k++){const x=11+k*16;d+='<rect x="'+x+'" y="24" width="12" height="12" fill="none" stroke="'+fg+'" stroke-width="1.3"/>';if(k%2)d+='<path d="M'+x+' 24l12 12M'+(x+12)+' 24l-12 12" stroke="'+fg+'" stroke-width="1.3"/>';}g=d+'<path d="M8 54q6-12 12 0t12 0 12 0 12 0 12 0 12 0 12 0" fill="none" stroke="'+ac+'" stroke-width="2.4"/>';}
+return '<svg viewBox="0 0 100 100" direction="ltr" aria-hidden="true"><rect width="100" height="100" fill="'+bg+'"/>'+g+'<text x="7" y="11" font-family="Space Mono,monospace" font-size="5" font-weight="700" fill="'+fg+'">AHOOD</text><text x="93" y="11" text-anchor="end" font-family="Space Mono,monospace" font-size="5" font-weight="700" fill="'+fg+'">'+r.y+'</text><text x="7" y="93" font-family="Anton,Impact,sans-serif" font-size="'+fs.toFixed(1)+'" fill="'+fg+'">'+esc(T)+'</text></svg>';
+};
+const crate=$('#crate');
+if(crate){crate.innerHTML=REL.map((r,i)=>{const kind=r.k==='album'?'آلبوم':'تک‌آهنگ';const where=r.u.indexOf('soundcloud')>-1?'SoundCloud':'Apple Music';const meta=kind+' '+fa(r.y)+(r.f?'، با '+esc(r.f):'');return '<a class="rel'+(r.k==='album'?' big':'')+'" href="'+esc(r.u)+'" target="_blank" rel="noopener" aria-label="'+esc(r.t)+'، '+meta+'، شنیدن در '+where+'"><div class="slv"><svg class="vin" viewBox="0 0 100 100" aria-hidden="true"><use href="#vin" width="100" height="100"/></svg><div class="art">'+sleeve(r,i)+'</div></div><div class="txt"><h3 dir="ltr">'+esc(r.t)+'</h3><p>'+meta+'</p></div></a>';}).join('');}
+
+const fits=$$('.fit');
+const fitAll=()=>{for(const el of fits){const box=el.parentElement.clientWidth;el.style.fontSize='100px';const w=el.getBoundingClientRect().width;if(w>0&&box>0)el.style.fontSize=(100*box/w)+'px';}};
+let lastW=-1;
+const fitObs=new ResizeObserver(()=>{const w=root.clientWidth;if(w!==lastW){lastW=w;fitAll();}});
+fitObs.observe(root);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);
+
+const bar=$('#bar');
+const onScroll=()=>bar.classList.toggle('solid',window.scrollY>24);
+window.addEventListener('scroll',onScroll,{passive:true});
+onScroll();
+
+const menu=$('#menu');
+const burger=$('#burger');
+const setMenu=(open,fromLink)=>{menu.classList.toggle('open',open);burger.setAttribute('aria-expanded',open?'true':'false');root.style.overflow=open?'hidden':'';if(open)$('[data-menu-close]',menu).focus();else if(!fromLink)burger.focus();};
+burger.addEventListener('click',()=>setMenu(true));
+$$('[data-menu-close]',menu).forEach(a=>a.addEventListener('click',()=>setMenu(false,a.tagName==='A')));
+
+const PROV=['تهران','البرز','اصفهان','فارس','خراسان رضوی','آذربایجان شرقی','آذربایجان غربی','اردبیل','مازندران','گیلان','گلستان','قم','مرکزی','قزوین','زنجان','همدان','کرمانشاه','کردستان','لرستان','ایلام','خوزستان','بوشهر','هرمزگان','کرمان','یزد','سمنان','خراسان شمالی','خراسان جنوبی','سیستان و بلوچستان','کهگیلویه و بویراحمد','چهارمحال و بختیاری'];
+$('#f-prov').insertAdjacentHTML('beforeend',PROV.map(p=>'<option>'+esc(p)+'</option>').join(''));
+
+const ED={
+digital:{fa:'دیجیتال',en:'DIGITAL',p:890000,ship:false,size:false,sym:'#p-digital'},
+cd:{fa:'فیزیکی',en:'CD',p:1690000,ship:true,size:false,sym:'#p-cd'},
+vip:{fa:'پک VIP',en:'VIP BOX',p:6900000,ship:true,size:true,sym:'#p-vip'},
+tee:{fa:'تیشرت',en:'T-SHIRT',p:2900000,ship:true,size:true,sym:'#p-tee'}
+};
+const sheet=$('#sheet');
+const form=$('#co');
+const done=$('#done');
+let cur=null;
+let opener=null;
+const amount=()=>parseInt(latin($('#f-amt').value).replace(/[^\d]/g,''),10)||0;
+const total=()=>{if(!cur)return;$('#sh-tot').textContent=money(Math.max(amount(),cur.p))+' تومان';};
+const setErr=(id,msg)=>{const e=$('#e-'+id);if(e)e.textContent=msg||'';const inp=$('#f-'+id);if(inp)inp.setAttribute('aria-invalid',msg?'true':'false');};
+const clearErr=()=>{['name','phone','email','size','prov','city','addr','post','amt'].forEach(id=>setErr(id,''));};
+const openSheet=(key,btn)=>{
+cur=ED[key];if(!cur)return;opener=btn;
+form.reset();clearErr();form.hidden=false;done.hidden=true;
+$('#sh-u').setAttribute('href',cur.sym);
+$('#sh-k').textContent=cur.en;$('#sh-t').textContent=cur.fa;$('#sh-p').textContent=money(cur.p);
+$('#fs-size').hidden=!cur.size;$('#fs-ship').hidden=!cur.ship;
+$('#f-amt').value=String(cur.p);
+$('#amt-h').textContent='حداقل '+money(cur.p)+' تومان؛ اگر دوست داری بیشتر حمایت کنی، مبلغ را بیشتر کن.';
+total();
+sheet.classList.add('open');root.style.overflow='hidden';
+$('#f-name').focus({preventScroll:true});
+};
+const closeSheet=()=>{sheet.classList.remove('open');root.style.overflow='';if(opener)opener.focus();};
+$$('[data-buy]').forEach(b=>b.addEventListener('click',()=>openSheet(b.dataset.buy,b)));
+$$('[data-close]',sheet).forEach(b=>b.addEventListener('click',closeSheet));
+$('#f-amt').addEventListener('input',total);
+form.addEventListener('submit',e=>{
+e.preventDefault();if(!cur)return;clearErr();
+const v=id=>$('#f-'+id).value.trim();
+const bad=[];
+const need=(id,ok,msg)=>{if(!ok){setErr(id,msg);bad.push(id);}};
+need('name',v('name').length>=3&&v('name').indexOf(' ')>0,'نام و نام خانوادگی را کامل بنویس.');
+need('phone',/^09\d{9}$/.test(latin(v('phone')).replace(/[\s-]/g,'')),'شماره موبایل باید با ۰۹ شروع شود و ۱۱ رقم باشد.');
+need('email',/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('email')),'ایمیل درست نیست.');
+if(cur.size)need('size',!!$('input[name=size]:checked',form),'سایز را انتخاب کن.');
+if(cur.ship){
+need('prov',v('prov')!=='','استان را انتخاب کن.');
+need('city',v('city').length>=2,'شهر را بنویس.');
+need('addr',v('addr').length>=10,'آدرس را کامل‌تر بنویس.');
+need('post',/^\d{10}$/.test(latin(v('post')).replace(/[\s-]/g,'')),'کد پستی ۱۰ رقم است.');
+}
+need('amt',amount()>=cur.p,'مبلغ نمی‌تواند کمتر از قیمت این نسخه باشد.');
+if(bad.length){const first=bad[0]==='size'?$('input[name=size]',form):$('#f-'+bad[0]);if(first)first.focus();return;}
+form.hidden=true;done.hidden=false;$('#done-t').focus();
+});
+
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(sheet.classList.contains('open'))closeSheet();else if(menu.classList.contains('open'))setMenu(false);});
+
+fitAll();
+}
+</script>
+</body>
+</html>
