@@ -88,7 +88,7 @@ h1,h2,h3,h4,p{margin:0}
 .copy .lead{margin-bottom:26px;color:var(--mute)}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
 .note{margin-top:18px;font-size:13px;color:var(--mute)}
-.rec{position:absolute;z-index:3;width:var(--rec);height:var(--rec);left:calc(var(--gut) - var(--rec) * .06);bottom:calc(var(--rec) / -2);pointer-events:none}
+.rec{position:absolute;z-index:3;width:var(--rec);height:var(--rec);left:calc(max(var(--gut), (100% - 1240px) / 2) - var(--rec) * .06);bottom:calc(var(--rec) / -2);pointer-events:none}
 .spin{transform-origin:300px 300px;animation:spin 9s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(max-width:760px){.hero-row{grid-template-columns:minmax(0,1fr);min-height:0;padding-bottom:calc(var(--rec) / 2 + 28px)}.rec{left:50%;margin-left:calc(var(--rec) / -2)}}
